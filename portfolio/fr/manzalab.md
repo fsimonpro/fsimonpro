@@ -98,8 +98,11 @@
 | <img src="../../assets/manzalab/clients/virtuality.svg" alt="VIRTUALITY" height="48" /> | **VIRTUALITY** (décembre 2020) : pendant le covid, j'ai organisé cet événement technique sur notre plateforme, à la place de l'événement physique au Carreau du Temple |
 
 #### Autres produits
-- **Teemew Mobile** : reprise en main d'une solution de formation sur mobile (Android, iOS), front-end Unity, back-end PHP / MySQL
-- **Backoffice SMART** (2019–2020) : l'un des principaux contributeurs (~380 commits) ; Unity WebGL + PHP / MySQL, image Docker, CI GitLab ; leaderboards, multilingue, badges, planification de notifications
+- **Applications mobiles Smart (Teemew Mobile)** (2019–2020) : **principal contributeur** de l'application. Application Unity de formation ludique (mini-jeux : match-3, quiz, mots mêlés, flashcards, jeux de rôle ; leaderboards, badges), livrée sur **iOS et Android** (et WebGL), déclinée en **marque blanche** pour de nombreux clients (Groupama, SFR, Kering, CAF, Polytechnique, bioMérieux, Estée Lauder, UPS, MAPA…) ; back-end PHP / MySQL
+  - Skins et thèmes propres à chaque client chargés en **AssetBundles**, connexion **hors ligne**, localisation (dont chinois et thaï), **safe area iOS**
+  - SDK : **Firebase** (Google Analytics for Firebase, configuration par client), **Easy Mobile Pro** (notifications), **Play Services Resolver** (dépendances Android) ; lancement de l'app depuis l'app SFR par **intent Android** (connexion automatique) ; passage en **IL2CPP**
+  - **CI GitLab** : builds Android, iOS et WebGL, une configuration de build par client
+- **Backoffice SMART** (2019–2020) : l'un des principaux contributeurs ; Unity WebGL + PHP / MySQL, image Docker, CI GitLab ; leaderboards, multilingue, badges, planification de notifications
 
 ### Lead
 - **Garant de l'architecture** : revues de code, tests unitaires

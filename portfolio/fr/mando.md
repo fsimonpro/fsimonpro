@@ -63,11 +63,11 @@ Le jeu faisait partie du lineup des 10 premiers jeux du store Oculus. Le SDK d'o
 
 - Application **iOS native** (iOS SDK, **Objective-C**) : messagerie instantanée qui transforme les conversations en bandes dessinées
 - Chaque utilisateur crée son avatar ; les messages s'affichent dans des bulles et les emojis deviennent des expressions du personnage
-- Fonctions spécifiques à l'iPhone : caméra, carnet d'adresses, interface clavier
+- Fonctions spécifiques à l'iPhone : caméra, carnet d'adresses, clavier natif
 - L'application est ensuite devenue *Striply* (startup de la French Tech Los Angeles) · [fiche Les Pépites Tech](https://lespepitestech.com/startup-de-la-french-tech/strip-messenger)
 
 #### SDK mobiles
-- **SDK d'achats in-app iOS** intégré puis déployé sur **tous les jeux du studio**
+- **SDK d'achats in-app iOS** codé en **Objective-C**, puis déployé sur **tous les jeux du studio**
 - **SDK Facebook**
 - Nombreux SDK mobiles : achats in-app, leaderboards, réseaux sociaux, régies publicitaires (Java pour certains SDK)
 

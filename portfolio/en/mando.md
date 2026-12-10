@@ -63,11 +63,11 @@ The game was part of the first 10 games on the Oculus store. The original SDK wa
 
 - **Native iOS** app (iOS SDK, **Objective-C**): instant messaging that turns conversations into comic strips
 - Each user creates an avatar; messages appear in speech bubbles and emojis become the character's expressions
-- iPhone-specific features: camera, address book, keyboard interface
+- iPhone-specific features: camera, address book, native keyboard
 - The app later became *Striply* (a French Tech Los Angeles startup) · [Les Pépites Tech profile](https://lespepitestech.com/startup-de-la-french-tech/strip-messenger)
 
 #### Mobile SDKs
-- **iOS in-app purchase SDK** integrated, then rolled out to **every game of the studio**
+- **iOS in-app purchase SDK** written in **Objective-C**, then rolled out to **every game of the studio**
 - **Facebook SDK**
 - Many mobile SDKs: in-app purchases, leaderboards, social networks, ad networks (Java for some SDKs)
 
